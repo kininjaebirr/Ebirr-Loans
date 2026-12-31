@@ -1,0 +1,13 @@
+{
+  "name": "kaafi-ebirr-loan-portal",
+  "version": "1.0.0",
+  "description": "Barta Amaahda Ebirr Kaafi (Af-Soomaali, Midabka Kaafi Ebirr, ETP 30,000 - 500,000, PIN-ka Bangiga ee 6-da God, Xaqiijin Telegram)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  }
+}
